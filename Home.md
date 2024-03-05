@@ -2,7 +2,7 @@ Welcome to the CEEvents wiki!
 
 This is a provisional "how to" guide to help the new, and the old, in installing the module the proper way.
 
-## Where to download the module:
+## Where to download the module
 
 You can find the module on either website. Whichever you use is to your own preference.
 
@@ -11,19 +11,19 @@ You can find the module on either website. Whichever you use is to your own pref
 
 :warning: Don't forget to download the various expansions and the default events.
 
-## Additional content:
+## Additional content
 
 * [Boukensha's Binder - Stories of Captivity](https://www.loverslab.com/files/file/13089-boukenshas-binder-stories-of-captivity/) by [B0ukensha](https://www.loverslab.com/profile/1863864-b0ukensha/)
 * [BC Captor: Hot Buttered Girls](https://www.loverslab.com/topic/203344-bc-captor-hot-buttered-girls/) by [SkipWestcott](https://www.loverslab.com/profile/7717511-skipwestcott/)
 
-## Dependencies:
+## Dependencies
 
 * [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
 * [UIExtenderEx](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102)
 * [Butterlib](https://www.nexusmods.com/mountandblade2bannerlord/mods/2018)
 * [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612)
 
-## Utilities:
+## Utilities
 
 * [Unblock Dlls](https://www.nexusmods.com/mountandblade2bannerlord/mods/397)
 * [Captivity Event: Stories viewer](https://www.loverslab.com/files/file/31336-captivity-event-stories-viewer/) by [bicobus](https://github.com/bicobus)
