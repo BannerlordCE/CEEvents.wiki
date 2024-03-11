@@ -15,6 +15,7 @@ You can find the module on either website. Whichever you use is to your own pref
 
 * [Boukensha's Binder - Stories of Captivity](https://www.loverslab.com/files/file/13089-boukenshas-binder-stories-of-captivity/) by [B0ukensha](https://www.loverslab.com/profile/1863864-b0ukensha/)
 * [BC Captor: Hot Buttered Girls](https://www.loverslab.com/topic/203344-bc-captor-hot-buttered-girls/) by [SkipWestcott](https://www.loverslab.com/profile/7717511-skipwestcott/)
+  * Requires [Bannerlord Slave Gear](https://www.loverslab.com/files/file/15481-bannerlord-slave-gear/)
 
 ## Dependencies
 
